@@ -1,0 +1,22 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* jay_connector
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. module: jay_connector
+#: model:ir.actions.server,name:jay_connector.jay_action_connect
+#: model:ir.ui.menu,name:jay_connector.jay_menu_connect
+msgid "Connect Jay"
+msgstr "Jay koppelen"
+
+#. module: jay_connector
+#: model:ir.ui.menu,name:jay_connector.jay_menu_root
+msgid "Jay"
+msgstr "Jay"

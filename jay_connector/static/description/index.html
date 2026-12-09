@@ -1,0 +1,130 @@
+<div style="max-width:960px;margin:0 auto;padding:8px 16px 40px;font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;line-height:1.6;color:#1f1f23;background:#ffffff;text-align:left">
+
+  <p style="margin:0 0 32px;font-size:14px;color:#52525b"><a href="#jay-fr" style="color:#6d28d9;text-decoration:underline">Lire en français</a>. <a href="#jay-nl" style="color:#6d28d9;text-decoration:underline">Lees in het Nederlands</a>.</p>
+
+  <!-- English -->
+  <div style="display:flex;flex-wrap:wrap;gap:40px;align-items:center;margin:0 0 56px">
+    <div style="flex:1 1 420px;min-width:0">
+      <h1 style="margin:0 0 16px;font-size:32px;line-height:1.25;font-weight:600;color:#1f1f23;text-wrap:balance">Jay writes your meeting notes into Odoo CRM</h1>
+      <p style="margin:0 0 16px">After a customer meeting, dictate a few sentences in the Jay app. Jay finds the contact, the company and the opportunity in Odoo, and proposes the note, the follow-up activity and the stage change. It writes them once you approve.</p>
+      <p style="margin:0 0 24px">This module adds a <strong>Connect Jay</strong> menu to your CRM, which opens Jay with your Odoo address already filled in.</p>
+      <p style="margin:0"><a href="https://www.jay-assistant.fr" style="display:inline-block;padding:12px 20px;background:#6d28d9;color:#ffffff;text-decoration:none;border-radius:3px;font-weight:600">Create a Jay account</a></p>
+    </div>
+    <div style="flex:0 1 300px;min-width:0">
+      <img src="app-chat.png" alt="In the Jay app, a dictated meeting note and the five actions Jay proposes for the CRM" style="display:block;width:100%;max-width:300px;height:auto;border:1px solid #e4e4e7"/>
+      <p style="margin:8px 0 0;font-size:14px;color:#52525b">A dictated note and the actions Jay proposes (example data).</p>
+    </div>
+  </div>
+
+  <h2 style="margin:0 0 16px;font-size:24px;line-height:1.3;font-weight:600;color:#1f1f23">How to connect</h2>
+  <ol style="margin:0 0 24px;padding:0 0 0 24px;max-width:720px">
+    <li style="margin:0 0 12px">An Odoo administrator installs this module, once for the whole database.</li>
+    <li style="margin:0 0 12px">In Odoo, open CRM, then Jay, then Connect Jay. Jay opens in a new tab with your Odoo address filled in.</li>
+    <li style="margin:0 0 12px">Sign in to Jay, or create your account.</li>
+    <li style="margin:0">Create an API key in your Odoo preferences and paste it into Jay, which shows you where to find it. Depending on your Odoo version, Jay also asks for the database name and your login.</li>
+  </ol>
+  <p style="margin:0 0 24px;max-width:720px">Each salesperson connects with their own key, so what Jay writes in Odoo carries their name.</p>
+  <img src="odoo-menu.png" alt="Odoo CRM with the Jay menu open and its Connect Jay entry" style="display:block;width:100%;max-width:660px;height:auto;border:1px solid #e4e4e7"/>
+  <p style="margin:8px 0 56px;font-size:14px;color:#52525b">The Jay menu in Odoo CRM, with its Connect Jay entry.</p>
+
+  <h2 style="margin:0 0 16px;font-size:24px;line-height:1.3;font-weight:600;color:#1f1f23">What Jay writes in Odoo</h2>
+  <table style="width:100%;border-collapse:collapse;margin:0 0 24px">
+    <tr><td style="padding:10px 16px 10px 0;border-top:1px solid #e4e4e7;color:#3f3f46;width:32%;vertical-align:top">Contacts and companies</td><td style="padding:10px 0;border-top:1px solid #e4e4e7">Finds them, creates them when they are missing, updates the phone, email or job title you mention.</td></tr>
+    <tr><td style="padding:10px 16px 10px 0;border-top:1px solid #e4e4e7;color:#3f3f46;vertical-align:top">Opportunities</td><td style="padding:10px 0;border-top:1px solid #e4e4e7">Creates them, moves them to the next stage, marks them won or lost.</td></tr>
+    <tr><td style="padding:10px 16px 10px 0;border-top:1px solid #e4e4e7;color:#3f3f46;vertical-align:top">Activities and meetings</td><td style="padding:10px 0;border-top:1px solid #e4e4e7">Schedules the follow-up you mention, with its date, and marks done what you say is done.</td></tr>
+    <tr><td style="padding:10px 16px 10px 0;border-top:1px solid #e4e4e7;border-bottom:1px solid #e4e4e7;color:#3f3f46;vertical-align:top">Notes</td><td style="padding:10px 0;border-top:1px solid #e4e4e7;border-bottom:1px solid #e4e4e7">Posts the meeting summary in the chatter of the contact or the opportunity.</td></tr>
+  </table>
+  <img src="odoo-note.png" alt="A meeting summary that Jay posted in the chatter of an Odoo opportunity, with its key points and next steps (in French)" style="display:block;width:100%;max-width:600px;height:auto;margin:0 0 48px;border:1px solid #e4e4e7"/>
+
+  <h2 style="margin:0 0 16px;font-size:24px;line-height:1.3;font-weight:600;color:#1f1f23">What this module does not do</h2>
+  <p style="margin:0 0 16px">The module only adds the Jay menu. It contains no Python code, adds no field, synchronises nothing and stores no key. Jay works through Odoo's external API, with the key you create, and you can revoke that key at any time from Account Security in Odoo.</p>
+  <p style="margin:0 0 48px">You can also connect without the module: in Jay, open Connections, choose Odoo, then paste your Odoo address and your API key.</p>
+
+  <h2 style="margin:0 0 16px;font-size:24px;line-height:1.3;font-weight:600;color:#1f1f23">Requirements</h2>
+  <table style="width:100%;border-collapse:collapse;margin:0 0 48px">
+    <tr><td style="padding:10px 16px 10px 0;border-top:1px solid #e4e4e7;color:#3f3f46;width:32%;vertical-align:top">Odoo</td><td style="padding:10px 0;border-top:1px solid #e4e4e7">Versions 17, 18 and 19, with the CRM app, on Odoo Online, Odoo.sh or your own server.</td></tr>
+    <tr><td style="padding:10px 16px 10px 0;border-top:1px solid #e4e4e7;color:#3f3f46;vertical-align:top">Installation</td><td style="padding:10px 0;border-top:1px solid #e4e4e7">By an Odoo administrator.</td></tr>
+    <tr><td style="padding:10px 16px 10px 0;border-top:1px solid #e4e4e7;border-bottom:1px solid #e4e4e7;color:#3f3f46;vertical-align:top">Jay</td><td style="padding:10px 0;border-top:1px solid #e4e4e7;border-bottom:1px solid #e4e4e7">A Jay account, on iPhone, Android or the web.</td></tr>
+  </table>
+
+  <h2 style="margin:0 0 16px;font-size:24px;line-height:1.3;font-weight:600;color:#1f1f23">Your data</h2>
+  <p style="margin:0 0 64px">To file a note in the right place, Jay reads the contacts, companies, opportunities and activities it needs, and writes only what you approve. Your Odoo API key is stored encrypted by Jay. Read the <a href="https://www.jay-assistant.fr/privacy" style="color:#6d28d9;text-decoration:underline">privacy policy</a>. Questions: <a href="mailto:hey@jay-assistant.fr" style="color:#6d28d9;text-decoration:underline">hey@jay-assistant.fr</a>.</p>
+
+  <!-- Français -->
+  <h2 id="jay-fr" style="margin:0 0 16px;padding-top:32px;border-top:1px solid #e4e4e7;font-size:24px;line-height:1.3;font-weight:600;color:#1f1f23">Français : Jay écrit vos comptes rendus de rendez-vous dans Odoo CRM</h2>
+  <p style="margin:0 0 16px">Après un rendez-vous client, dictez quelques phrases dans l'application Jay. Jay retrouve le contact, la société et l'opportunité dans Odoo, puis propose la note, l'activité de relance et le changement d'étape. Il les écrit une fois que vous les avez validés.</p>
+  <p style="margin:0 0 40px">Ce module ajoute au CRM un menu <strong>Connecter Jay</strong>, qui ouvre Jay avec l'adresse de votre Odoo déjà remplie.</p>
+
+  <h3 style="margin:0 0 12px;font-size:20px;line-height:1.3;font-weight:600;color:#1f1f23">Se connecter</h3>
+  <ol style="margin:0 0 24px;padding:0 0 0 24px;max-width:720px">
+    <li style="margin:0 0 12px">Un administrateur Odoo installe ce module, une fois pour toute la base.</li>
+    <li style="margin:0 0 12px">Dans Odoo, ouvrez CRM, puis Jay, puis Connecter Jay. Jay s'ouvre dans un nouvel onglet avec l'adresse de votre Odoo déjà remplie.</li>
+    <li style="margin:0 0 12px">Connectez-vous à Jay, ou créez votre compte.</li>
+    <li style="margin:0">Créez une clé API dans vos préférences Odoo et collez-la dans Jay, qui vous montre où la trouver. Selon votre version d'Odoo, Jay demande aussi le nom de la base et votre identifiant.</li>
+  </ol>
+  <p style="margin:0 0 24px;max-width:720px">Chaque commercial se connecte avec sa propre clé : ce que Jay écrit dans Odoo porte son nom.</p>
+  <img src="odoo-menu-fr.png" alt="Odoo CRM en français, avec le menu Jay ouvert sur Connecter Jay" style="display:block;width:100%;max-width:660px;height:auto;border:1px solid #e4e4e7"/>
+  <p style="margin:8px 0 48px;font-size:14px;color:#52525b">Le menu Jay dans Odoo CRM, avec son entrée Connecter Jay.</p>
+
+  <h3 style="margin:0 0 12px;font-size:20px;line-height:1.3;font-weight:600;color:#1f1f23">Ce que Jay écrit dans Odoo</h3>
+  <table style="width:100%;border-collapse:collapse;margin:0 0 24px">
+    <tr><td style="padding:10px 16px 10px 0;border-top:1px solid #e4e4e7;color:#3f3f46;vertical-align:top;width:32%">Contacts et sociétés</td><td style="padding:10px 0;border-top:1px solid #e4e4e7">Les retrouve, les crée s'ils manquent, met à jour le téléphone, l'e-mail ou la fonction que vous citez.</td></tr>
+    <tr><td style="padding:10px 16px 10px 0;border-top:1px solid #e4e4e7;color:#3f3f46;vertical-align:top">Opportunités</td><td style="padding:10px 0;border-top:1px solid #e4e4e7">Les crée, les fait passer à l'étape suivante, les marque gagnées ou perdues.</td></tr>
+    <tr><td style="padding:10px 16px 10px 0;border-top:1px solid #e4e4e7;color:#3f3f46;vertical-align:top">Activités et rendez-vous</td><td style="padding:10px 0;border-top:1px solid #e4e4e7">Planifie la relance que vous citez, avec sa date, et marque comme fait ce que vous dites fait.</td></tr>
+    <tr><td style="padding:10px 16px 10px 0;border-top:1px solid #e4e4e7;color:#3f3f46;vertical-align:top;border-bottom:1px solid #e4e4e7">Notes</td><td style="padding:10px 0;border-top:1px solid #e4e4e7;border-bottom:1px solid #e4e4e7">Pose le compte rendu du rendez-vous dans le fil de discussion du contact ou de l'opportunité.</td></tr>
+  </table>
+  <img src="odoo-note.png" alt="Un compte rendu que Jay a posté dans le fil d'une opportunité Odoo, avec ses points clés et ses prochaines étapes" style="display:block;width:100%;max-width:600px;height:auto;margin:0 0 40px;border:1px solid #e4e4e7"/>
+
+  <h3 style="margin:0 0 12px;font-size:20px;line-height:1.3;font-weight:600;color:#1f1f23">Ce que ce module ne fait pas</h3>
+  <p style="margin:0 0 16px">Le module n'ajoute que le menu Jay. Il ne contient aucun code Python, n'ajoute aucun champ, ne synchronise rien et ne stocke aucune clé. Jay passe par l'API externe d'Odoo, avec la clé que vous créez, et vous pouvez révoquer cette clé à tout moment depuis Sécurité du compte dans Odoo.</p>
+  <p style="margin:0 0 40px">Vous pouvez aussi vous connecter sans le module : dans Jay, ouvrez Connexions, choisissez Odoo, puis collez l'adresse de votre Odoo et votre clé API.</p>
+
+  <h3 style="margin:0 0 12px;font-size:20px;line-height:1.3;font-weight:600;color:#1f1f23">Prérequis</h3>
+  <table style="width:100%;border-collapse:collapse;margin:0 0 40px">
+    <tr><td style="padding:10px 16px 10px 0;border-top:1px solid #e4e4e7;color:#3f3f46;vertical-align:top;width:32%">Odoo</td><td style="padding:10px 0;border-top:1px solid #e4e4e7">Versions 17, 18 et 19, avec l'application CRM, sur Odoo Online, Odoo.sh ou votre propre serveur.</td></tr>
+    <tr><td style="padding:10px 16px 10px 0;border-top:1px solid #e4e4e7;color:#3f3f46;vertical-align:top">Installation</td><td style="padding:10px 0;border-top:1px solid #e4e4e7">Par un administrateur Odoo.</td></tr>
+    <tr><td style="padding:10px 16px 10px 0;border-top:1px solid #e4e4e7;color:#3f3f46;vertical-align:top;border-bottom:1px solid #e4e4e7">Jay</td><td style="padding:10px 0;border-top:1px solid #e4e4e7;border-bottom:1px solid #e4e4e7">Un compte Jay, sur iPhone, Android ou le web.</td></tr>
+  </table>
+
+  <h3 style="margin:0 0 12px;font-size:20px;line-height:1.3;font-weight:600;color:#1f1f23">Vos données</h3>
+  <p style="margin:0 0 64px">Pour classer une note au bon endroit, Jay lit les contacts, les sociétés, les opportunités et les activités dont il a besoin, et n'écrit que ce que vous validez. Votre clé API Odoo est conservée chiffrée par Jay. Lisez la <a href="https://www.jay-assistant.fr/privacy" style="color:#6d28d9;text-decoration:underline">politique de confidentialité</a>. Questions : <a href="mailto:hey@jay-assistant.fr" style="color:#6d28d9;text-decoration:underline">hey@jay-assistant.fr</a>.</p>
+
+  <!-- Nederlands -->
+  <h2 id="jay-nl" style="margin:0 0 16px;padding-top:32px;border-top:1px solid #e4e4e7;font-size:24px;line-height:1.3;font-weight:600;color:#1f1f23">Nederlands: Jay schrijft uw gespreksverslagen in Odoo CRM</h2>
+  <p style="margin:0 0 16px">Spreek na een klantgesprek een paar zinnen in in de Jay-app. Jay vindt het contact, het bedrijf en de verkoopkans in Odoo, en stelt de notitie, de opvolgactiviteit en de fasewijziging voor. Jay schrijft ze pas weg nadat u ze hebt goedgekeurd.</p>
+  <p style="margin:0 0 40px">Deze module voegt aan uw CRM het menu <strong>Jay koppelen</strong> toe, dat Jay opent met het adres van uw Odoo al ingevuld.</p>
+
+  <h3 style="margin:0 0 12px;font-size:20px;line-height:1.3;font-weight:600;color:#1f1f23">Koppelen</h3>
+  <ol style="margin:0 0 24px;padding:0 0 0 24px;max-width:720px">
+    <li style="margin:0 0 12px">Een Odoo-beheerder installeert deze module, één keer voor de hele database.</li>
+    <li style="margin:0 0 12px">Open in Odoo CRM, dan Jay, dan Jay koppelen. Jay opent in een nieuw tabblad met het adres van uw Odoo al ingevuld.</li>
+    <li style="margin:0 0 12px">Meld u aan bij Jay, of maak uw account aan.</li>
+    <li style="margin:0">Maak een API-sleutel aan in uw Odoo-voorkeuren en plak die in Jay, dat u toont waar u die vindt. Afhankelijk van uw Odoo-versie vraagt Jay ook de naam van de database en uw login.</li>
+  </ol>
+  <p style="margin:0 0 24px;max-width:720px">Elke verkoper koppelt met een eigen sleutel, dus wat Jay in Odoo schrijft, staat op naam van die verkoper.</p>
+  <img src="odoo-menu-nl.png" alt="Odoo CRM in het Nederlands, met het Jay-menu open op Jay koppelen" style="display:block;width:100%;max-width:660px;height:auto;border:1px solid #e4e4e7"/>
+  <p style="margin:8px 0 48px;font-size:14px;color:#52525b">Het Jay-menu in Odoo CRM, met de optie Jay koppelen.</p>
+
+  <h3 style="margin:0 0 12px;font-size:20px;line-height:1.3;font-weight:600;color:#1f1f23">Wat Jay in Odoo schrijft</h3>
+  <table style="width:100%;border-collapse:collapse;margin:0 0 24px">
+    <tr><td style="padding:10px 16px 10px 0;border-top:1px solid #e4e4e7;color:#3f3f46;vertical-align:top;width:32%">Contacten en bedrijven</td><td style="padding:10px 0;border-top:1px solid #e4e4e7">Zoekt ze op, maakt ze aan als ze ontbreken, werkt het telefoonnummer, het e-mailadres of de functie bij die u noemt.</td></tr>
+    <tr><td style="padding:10px 16px 10px 0;border-top:1px solid #e4e4e7;color:#3f3f46;vertical-align:top">Verkoopkansen</td><td style="padding:10px 0;border-top:1px solid #e4e4e7">Maakt ze aan, zet ze in de volgende fase, markeert ze als gewonnen of verloren.</td></tr>
+    <tr><td style="padding:10px 16px 10px 0;border-top:1px solid #e4e4e7;color:#3f3f46;vertical-align:top">Activiteiten en afspraken</td><td style="padding:10px 0;border-top:1px solid #e4e4e7">Plant de opvolging die u noemt, met de datum, en markeert als gedaan wat u gedaan noemt.</td></tr>
+    <tr><td style="padding:10px 16px 10px 0;border-top:1px solid #e4e4e7;color:#3f3f46;vertical-align:top;border-bottom:1px solid #e4e4e7">Notities</td><td style="padding:10px 0;border-top:1px solid #e4e4e7;border-bottom:1px solid #e4e4e7">Plaatst het gespreksverslag in de chatter van het contact of de verkoopkans.</td></tr>
+  </table>
+  <img src="odoo-note.png" alt="Een gespreksverslag dat Jay in de chatter van een Odoo-verkoopkans heeft geplaatst, met kernpunten en volgende stappen (in het Frans)" style="display:block;width:100%;max-width:600px;height:auto;margin:0 0 40px;border:1px solid #e4e4e7"/>
+
+  <h3 style="margin:0 0 12px;font-size:20px;line-height:1.3;font-weight:600;color:#1f1f23">Wat deze module niet doet</h3>
+  <p style="margin:0 0 16px">De module voegt alleen het Jay-menu toe. Ze bevat geen Python-code, voegt geen veld toe, synchroniseert niets en bewaart geen sleutel. Jay werkt via de externe API van Odoo, met de sleutel die u aanmaakt, en u kunt die sleutel op elk moment intrekken via Accountbeveiliging in Odoo.</p>
+  <p style="margin:0 0 40px">U kunt ook zonder de module koppelen: open in Jay Verbindingen, kies Odoo en plak het adres van uw Odoo en uw API-sleutel.</p>
+
+  <h3 style="margin:0 0 12px;font-size:20px;line-height:1.3;font-weight:600;color:#1f1f23">Vereisten</h3>
+  <table style="width:100%;border-collapse:collapse;margin:0 0 40px">
+    <tr><td style="padding:10px 16px 10px 0;border-top:1px solid #e4e4e7;color:#3f3f46;vertical-align:top;width:32%">Odoo</td><td style="padding:10px 0;border-top:1px solid #e4e4e7">Versie 17, 18 en 19, met de CRM-app, op Odoo Online, Odoo.sh of uw eigen server.</td></tr>
+    <tr><td style="padding:10px 16px 10px 0;border-top:1px solid #e4e4e7;color:#3f3f46;vertical-align:top">Installatie</td><td style="padding:10px 0;border-top:1px solid #e4e4e7">Door een Odoo-beheerder.</td></tr>
+    <tr><td style="padding:10px 16px 10px 0;border-top:1px solid #e4e4e7;color:#3f3f46;vertical-align:top;border-bottom:1px solid #e4e4e7">Jay</td><td style="padding:10px 0;border-top:1px solid #e4e4e7;border-bottom:1px solid #e4e4e7">Een Jay-account, op iPhone, Android of het web.</td></tr>
+  </table>
+
+  <h3 style="margin:0 0 12px;font-size:20px;line-height:1.3;font-weight:600;color:#1f1f23">Uw gegevens</h3>
+  <p style="margin:0 0 0">Om een notitie op de juiste plek te zetten, leest Jay de contacten, bedrijven, verkoopkansen en activiteiten die het nodig heeft, en schrijft het alleen wat u goedkeurt. Uw Odoo-API-sleutel wordt versleuteld bewaard door Jay. Lees het <a href="https://www.jay-assistant.fr/privacy" style="color:#6d28d9;text-decoration:underline">privacybeleid</a>. Vragen: <a href="mailto:hey@jay-assistant.fr" style="color:#6d28d9;text-decoration:underline">hey@jay-assistant.fr</a>.</p>
+</div>
