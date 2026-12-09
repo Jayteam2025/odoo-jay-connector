@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="jay_menu_root" name="Jay" parent="crm.crm_menu_root" sequence="90" groups="sales_team.group_sale_salesman"/>
+    <menuitem id="jay_menu_connect" name="Connect Jay" parent="jay_menu_root" action="jay_action_connect" sequence="1" groups="sales_team.group_sale_salesman"/>
+</odoo>
